@@ -1,0 +1,15 @@
+# Go
+*.exe
+*.test
+*.out
+bin/
+
+# Run output
+runs/
+data/
+
+# Local env
+.env
+
+# Build guides (local only)
+context-docs/
